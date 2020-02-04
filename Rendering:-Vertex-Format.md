@@ -45,7 +45,7 @@ index_size = lambda power: ((2 ** power) + 1) * (2 ** power) * 8
 ```
 To draw using `GL_TRIANGLE_STRIP` you need `(start, length)` of the indices for each row of any given displacement.  
 However with `GL_TRIANGLES` you need only give the `(start, length)` of the entire displacement's indices.  
-QtPyHammer uses the GL_TRIANGLES approach, resulting in more slightly VRAM usage, but simpler draw calls.
+QtPyHammer uses the `GL_TRIANGLES` approach, resulting in more slightly VRAM usage, but simpler draw calls.
 
 ***
 
