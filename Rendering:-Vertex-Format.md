@@ -2,21 +2,20 @@
 
 ## 44 byte BRUSH vertex:
 ```
-12 bytes  (3 float32)  Position
-12 bytes  (3 float32)  Normal
-8  bytes  (2 float32)  UV
-12 bytes  (3 float32)  Colour
+[ SIZE ]  [  TYPE   ]  [ USE  ]  [  GL ATTRIB  ]
+12 bytes  (3 float32)  Position  vertex_position
+12 bytes  (3 float32)  Normal    vertex_normal
+8  bytes  (2 float32)  UV        vertex_uv
+12 bytes  (3 float32)  Colour    editor_colour
 ```
-
-***
-
 ## 44 byte DISPLACEMENT vertex:
 ```
-12 bytes  (3 float32)  Position
-4  bytes  (1 float32)  Alpha
-8  bytes  (2 padding)  0x0000
-8  bytes  (2 float32)  UV
-12 bytes  (3 float32)  Colour
+[ SIZE ]  [  TYPE   ]  [ USE  ]  [  GL ATTRIB  ]
+12 bytes  (3 float32)  Position  vertex_position
+4  bytes  (1 float32)  Blend     blend_alpha
+8  bytes  (2 0x0000 )  Padding
+8  bytes  (2 float32)  UV        vertex_uv
+12 bytes  (3 float32)  Colour    editor_colour
 ```
 ### Displacement Structures:
 ```
@@ -46,9 +45,6 @@ index_size = lambda power: ((2 ** power) + 1) * (2 ** power) * 8
 To draw using `GL_TRIANGLE_STRIP` you need `(start, length)` of the indices for each row of any given displacement.  
 However with `GL_TRIANGLES` you need only give the `(start, length)` of the entire displacement's indices.  
 QtPyHammer uses the `GL_TRIANGLES` approach, resulting in more slightly VRAM usage, but simpler draw calls.
-
-***
-
 ## MEMORY USAGE:
 ```
 1 Triangle  144 bytes (132 VERTICES +  12 INDICES)
