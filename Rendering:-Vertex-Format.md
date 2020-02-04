@@ -68,16 +68,16 @@ QtPyHammer uses the `GL_TRIANGLES` approach, resulting in more slightly VRAM usa
                            2176 bytes INDICES GL_TRIANGLES
                            6144 bytes INDICES GL_TRIANGLE_STRIP
 
-100 Power 2 Displacements   110 000 ~110KB VERTICES
-                             16 000 ~ 16KB INDICES (GL_TRIANGLES)
-                            126 000 ~126KB VERTICES & INDICES
+100 Power 2 Displacements   110 000 ~ 110KB VERTICES
+                             16 000 ~  16KB INDICES GL_TRIANGLES
+                            126 000 ~ 126KB VERTICES & INDICES
 
-100 Power 3 Displacements   356 400 ~360KB VERTICES
-                             57 600 ~ 58KB INDICES (GL_TRIANGLES)
-                            414 000 ~414KB VERTICES & INDICES
+100 Power 3 Displacements   356 400 ~ 360KB VERTICES
+                             57 600 ~  58KB INDICES GL_TRIANGLES
+                            414 000 ~ 414KB VERTICES & INDICES
 
 100 Power 2 + 100 Power 3   110 000 + 356 400 = 466 400  ~ 467KB VERTICES
-                             16 000 +  57 600 =  73 600  ~  74KB INDICES (GL_TRIANGLES)
+                             16 000 +  57 600 =  73 600  ~  74KB INDICES GL_TRIANGLES
                             466 400 +  73 600 = 540 000  ~ 540KB VERTICES & INDICES
 ```
 ```
