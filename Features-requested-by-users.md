@@ -4,7 +4,8 @@
 Alt+RMB texture wrap without reassigning materials  
 Always store an editor camera in the .vmf (pick up from where you left off in your previous session)  
 Auto-align & scramble textures for beams, stairs and other tedious / repetitive brushwork  
-Better alignment options
+Better alignment options  
+Choose a default texture for brushes in settings  
 Forest fill randomly rotate Z (optional) 
 Forest fill snap to ground  
 Group faces to share material
