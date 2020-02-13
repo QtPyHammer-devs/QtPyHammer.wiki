@@ -1,5 +1,5 @@
 The core idea behind QtPyHammer is to make it easy to contribute to, be that contribution in the form of:
- - Custom Configurations
+ - Custom User Configs
  - Addons (scripts)
  - New tools for map makers
  - Alternate UI
