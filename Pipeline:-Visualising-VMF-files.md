@@ -70,15 +70,21 @@ This system could certainly use a lot of refinement and a clearer rendering pipe
     |   |- detailvbsp
     |   |- detailmaterial
     |   |-- solid
+    |   |   |- id
+    |   |   |-- side
+    |   |   |   |- id
+    |   |   |   |- plane
+    |   |   |   |- material
+    |   |   |   |- uaxis
+    |   |   |   |- vaxis
     |   |   |-- side
     |   |   |-- side
     |   |   |-- side
-    |   |___|-- side
+    |   |-- editor
+    |   |___|- color
     |   |-- solid
     |   |   |-- side
-    |   |   |-- side
-    |   |   |-- side
-    |___|___|-- side
+    |___|___|-- ...
     |-- entity
     |-- entity
     |-- entity
