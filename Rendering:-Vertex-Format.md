@@ -13,7 +13,7 @@
 [ SIZE ]  [  TYPE   ]  [ USE  ]  [  GL ATTRIB  ]
 12 bytes  (3 float32)  Position  vertex_position
 4  bytes  (1 float32)  Blend     blend_alpha
-8  bytes  (2 0x0000 )  Padding
+8  bytes  (2 0x0000 )
 8  bytes  (2 float32)  UV        vertex_uv
 12 bytes  (3 float32)  Colour    editor_colour
 ```
