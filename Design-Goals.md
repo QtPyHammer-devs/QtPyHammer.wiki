@@ -10,7 +10,7 @@ This is why the QPH/src/main/python folder has the following file structure\:
     |- ops\       # the functions attached to the interface
     |- ui\        # the visual user interface
     |- utilities\ # classes and functions for handling brushes, 3D math, rendering, etc.
-    |- main.py    # the script that runs it all
+    |- hammer.py  # the script that runs it all
   
   
 Separating ops from the ui makes it easier for a contributor to create something new.  
