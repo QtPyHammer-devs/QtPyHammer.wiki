@@ -5,7 +5,7 @@ The core idea behind QtPyHammer is to make it easy to contribute to, be that con
  - Alternate UI
 
 
-This is why the QPH/src/main/python folder has the following file structure\:  
+This is why the QtPyHammer folder has the following file structure\:  
 
     |- ops\       # the functions attached to the interface
     |- ui\        # the visual user interface
